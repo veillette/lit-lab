@@ -12,7 +12,7 @@
     "jose": "^6.2.18"
   },
   "devDependencies": {
-    "@11ty/eleventy": "4.0.0-alpha.10",
+    "@11ty/eleventy": "4.0.0-alpha.13",
     "wrangler": "^4.167.0"
   },
   "engines": {
