@@ -9,11 +9,11 @@
     "deploy": "eleventy && wrangler deploy"
   },
   "dependencies": {
-    "jose": "^6.2.18"
+    "jose": "^6.3.1"
   },
   "devDependencies": {
     "@11ty/eleventy": "4.0.0-alpha.13",
-    "wrangler": "^4.167.0"
+    "wrangler": "^4.173.1"
   },
   "engines": {
     "node": ">=22.15.0"
