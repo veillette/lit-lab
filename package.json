@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "@11ty/eleventy": "4.0.0-alpha.13",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.2"
   },
   "engines": {
     "node": ">=22.15.0"
